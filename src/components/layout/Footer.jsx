@@ -18,7 +18,7 @@ export default function Footer() {
                 style={{ background: 'linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%)' }}>
                 <GraduationCap size={22} color="white" />
               </div>
-                <span style={{ fontFamily: 'Sora, sans-serif', fontWeight: 800, fontSize: '1.3rem', color: 'var(--text-primary)' }}>
+              <span style={{ fontFamily: 'Sora, sans-serif', fontWeight: 800, fontSize: '1.3rem', color: 'var(--text-primary)' }}>
                 Let's <span style={{ color: 'var(--brand)' }}>Learn</span>
               </span>
             </div>
@@ -67,15 +67,13 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        
+
         <div className="mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4"
           style={{ borderTop: '1px solid var(--border)' }}>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>
-            © 2025 Let's Learn. All rights reserved.
+
           </p>
-          <p className="flex items-center gap-1" style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>
-            Made with <Heart size={12} style={{ color: '#ef4444' }} fill="#ef4444" /> for learners everywhere
-          </p>
+
         </div>
       </div>
     </footer>
